@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secret Fun 😉</title>
+<style>
+body {
+  background: yellow;
+  text-align: center;
+  font-family: Comic Sans MS, cursive;
+  padding-top: 50px;
+}
+h1 { color: red; font-size: 40px; }
+button {
+  padding: 20px;
+  font-size: 25px;
+  border-radius: 15px;
+  background: orange;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+p { font-size: 22px; color: purple; }
+</style>
+</head>
+<body>
+
+<h1>🎉 Click for Fun! 🎉</h1>
+
+<button onclick="show()">Click Me 😜</button>
+
+<p id="msg"></p>
+
+<script>
+function show() {
+  const messages = [
+    "You are super cute 😏",
+    "Haha! Someone coded this just for you 😄",
+    "Do you like surprises? 😉",
+    "Warning: Smile overload incoming 😎",
+    "I hope your day is as fun as you are! 💕"
+  ];
+  const randomIndex = Math.floor(Math.random() * messages.length);
+  document.getElementById("msg").innerHTML = messages[randomIndex];
+}
+</script>
+
+</body>
+</html>
